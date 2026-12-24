@@ -41,6 +41,7 @@ Full-stack legal-tech SaaS for Indian law: RAG knowledge base, hybrid web intel,
 ---
 
 ## Architecture
+<img width="713" height="897" alt="image" src="https://github.com/user-attachments/assets/193b995a-ed07-430a-b233-5db4b7034e5c" />
 
 ```
 Browser → nginx → Next.js (web) → FastAPI (api)
